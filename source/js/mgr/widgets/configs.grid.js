@@ -57,7 +57,8 @@ CustomRequest.grid.Configs = function (config) {
                 scope: this
             },
             menuDisabled: true,
-            width: 40
+            width: 68,
+            fixed: true
         }],
         tbar: [{
             text: _('customrequest.configs_create'),
